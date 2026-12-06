@@ -3,6 +3,8 @@
 ## Deskripsi
 Berisi dan memuat kode eksperimen serta aplikasi web Sistem Pendukung Keputusan (SPK) untuk menentukan prioritas fasilitas kesehatan di kecamatan-kecamatan Kota Makassar menggunakan pendekatan *hybrid* metode **Simple Additive Weighting (SAW)** dan **Technique for Order of Preference by Similarity to Ideal Solution (TOPSIS)**. Sistem ini mengolah data kependudukan dan fasilitas kesehatan per kecamatan serta bobot kriteria penilaian untuk menyusun peringkat prioritas secara objektif dan mendukung pengujian pengguna.
 
+- **Tautan Pengujian Sistem:** https://lydiasasmita.github.io/Sistem_Pemerataan_Fasilitas_Kesehatan_Kota-Makassar/
+
 ## Dataset
 Dataset yang digunakan bersumber dari publikasi resmi **Badan Pusat Statistik Kota Makassar** mengenai data kependudukan dan fasilitas kesehatan per kecamatan di Kota Makassar, yang kemudian distrukturkan menjadi kriteria penilaian untuk perhitungan *hybrid* SAW-TOPSIS:
 - **Nama Data:** Data kependudukan dan fasilitas kesehatan Kota Makassar
